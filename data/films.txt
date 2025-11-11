@@ -1,0 +1,4 @@
+MaPhim|TenPhim|GioBatDau|ThoiLuong|GiaVe
+M001|Fast & Code|18:00|120|90000
+M002|Code: The Return|20:30|90|95000
+M003|Ahihi|23:00|120|120000

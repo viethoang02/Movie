@@ -1,0 +1,52 @@
++----------------+
+|    main.cpp    |  <- Chương trình chính
++----------------+
+| main()         |  - Hiển thị menu chính
+|                |  - Gọi User/Admin menu
+|                |
+| UserFlow()     |  - Gọi HienThiDanhSachPhim()
+|                |  - Chọn phim
+|                |  - Gọi HienThiSodoGhe()
+|                |  - Gọi ChonGhe()
+|                |  - Gọi DatVe() -> GhiFileVe()
+|                |
+| AdminFlow()    |  - DangNhapAdmin()
+|                |  - ThemPhim() / XoaPhim() / CapNhatPhim()
+|                |  - HienThiDanhSachVe()
++----------------+
+        |
+        v
++----------------+
+|  Movie.h       |  <- Struct / Class Movie
++----------------+
+| Movie          |  - maPhim, tenPhim, gioChieu, giaVe, ghe[5][5]
+| HienThiDanhSachPhim(Movie[], int) |
+| HienThiSodoGhe(Movie&) |
++----------------+
+        |
+        v
++----------------+
+|  Ticket.h      |  <- Struct / Class Ticket
++----------------+
+| Ticket         |  - maVe, tenKhach, maPhim, hang, cot, tongTien
+| DatVe(Movie&, Ticket[], int&) |
+| ChonGhe(Movie&, int&, int&)  |
++----------------+
+        |
+        v
++----------------+
+| FileHelper.h   |  <- Xử lý file I/O
++----------------+
+| DocFilePhim(Movie[]) -> int |
+| GhiFileVe(Ticket[], int)   |
+| (Tuong lai) DocFileVe(Ticket[]) |
++----------------+
+        |
+        v
++----------------+
+| Utils.h        |  <- Hàm tiện ích
++----------------+
+| SinhMaVe()     |
+| ValidateInput()|
+| (Sau này) GoiYGhe(Movie&) |
++----------------+
